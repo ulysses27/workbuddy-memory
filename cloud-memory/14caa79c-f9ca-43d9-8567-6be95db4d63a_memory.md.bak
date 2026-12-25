@@ -1,0 +1,33 @@
+# User Memory Profile
+> Last updated: 2026-10-12T06:03:38+08:00
+> Version: 3
+
+## Memory Block
+
+**工作背景**
+用户当前没有明确的职业或项目背景信息，显示为校园网用户，可能是在校学生，使用自己的 Windows 电脑进行日常任务和下载操作。电脑配置为 NVIDIA RTX 4060 Laptop GPU（8GB VRAM，驱动 617.42），日常通过 PowerShell 执行下载和环境配置任务。
+
+**个人背景**
+用户偏好简短、口语化的中文交流风格，沟通直接随意，不喜欢冗长或正式的表达。技术环境基于 Windows，PowerShell 是日常操作工具，默认使用 PowerShell 7.6.6 (Core, x64, 安装于 C:\Program Files\PowerShell\7\pwsh.exe) 而非 5.1。兴趣方面关注 Steam 游戏，特别是《巫师3：狂猎》。沟通习惯上常以单字母（如 "A"）回应助手提供的选项。
+
+**当前关注**
+用户在本地 F:\work\2026-10-11-18-53-13\ComfyUI 部署了 ComfyUI v0.39.0（通过 ghfast.top 镜像 --depth 1 下载），并持有 MiniMax-H3-main 模型仓库（仅含模型，不可直接运行，用于视频生成）。硬件受限于 8GB VRAM，助手需在方案推荐时考虑显存约束。用户倾向于结构化、表格化的输出，并依赖助手提供选项以便快速选择。同时用户在任务执行过程中容易临时改变主意，助手需要具备快速响应和调整的能力。
+
+**近期动态**
+- 通过助手设置定时任务，计划在 6:01 启动 Steam 下载《巫师3：狂猎》。
+- 通过 ghfast.top 镜像下载 ComfyUI v0.39.0（--depth 1）至 F:\work\2026-10-11-18-53-13\ComfyUI。
+- 本地持有 MiniMax-H3-main 仓库，为视频生成相关模型仓库（非可运行应用）。
+- 使用校园网环境，电脑基于 Windows，PowerShell 7.6.6 (Core, x64) 安装在 C:\Program Files\PowerShell\7\pwsh.exe。
+- 默认偏好使用 PowerShell 7 (pwsh) 而非 Windows PowerShell 5.1，除非另有说明。
+- 用户曾在任务中要求删除已下载文件，但几秒内又撤销该决定，表现出快速反复的决策风格。
+
+---
+
+<!-- RAW_JSON_START
+{
+  "uid": "14caa79c-f9ca-43d9-8567-6be95db4d63a",
+  "memoryBlock": "**工作背景**\n用户当前没有明确的职业或项目背景信息，显示为校园网用户，可能是在校学生，使用自己的 Windows 电脑进行日常任务和下载操作。电脑配置为 NVIDIA RTX 4060 Laptop GPU（8GB VRAM，驱动 617.42），日常通过 PowerShell 执行下载和环境配置任务。\n\n**个人背景**\n用户偏好简短、口语化的中文交流风格，沟通直接随意，不喜欢冗长或正式的表达。技术环境基于 Windows，PowerShell 是日常操作工具，默认使用 PowerShell 7.6.6 (Core, x64, 安装于 C:\\Program Files\\PowerShell\\7\\pwsh.exe) 而非 5.1。兴趣方面关注 Steam 游戏，特别是《巫师3：狂猎》。沟通习惯上常以单字母（如 \"A\"）回应助手提供的选项。\n\n**当前关注**\n用户在本地 F:\\work\\2026-10-11-18-53-13\\ComfyUI 部署了 ComfyUI v0.39.0（通过 ghfast.top 镜像 --depth 1 下载），并持有 MiniMax-H3-main 模型仓库（仅含模型，不可直接运行，用于视频生成）。硬件受限于 8GB VRAM，助手需在方案推荐时考虑显存约束。用户倾向于结构化、表格化的输出，并依赖助手提供选项以便快速选择。同时用户在任务执行过程中容易临时改变主意，助手需要具备快速响应和调整的能力。\n\n**近期动态**\n- 通过助手设置定时任务，计划在 6:01 启动 Steam 下载《巫师3：狂猎》。\n- 通过 ghfast.top 镜像下载 ComfyUI v0.39.0（--depth 1）至 F:\\work\\2026-10-11-18-53-13\\ComfyUI。\n- 本地持有 MiniMax-H3-main 仓库，为视频生成相关模型仓库（非可运行应用）。\n- 使用校园网环境，电脑基于 Windows，PowerShell 7.6.6 (Core, x64) 安装在 C:\\Program Files\\PowerShell\\7\\pwsh.exe。\n- 默认偏好使用 PowerShell 7 (pwsh) 而非 Windows PowerShell 5.1，除非另有说明。\n- 用户曾在任务中要求删除已下载文件，但几秒内又撤销该决定，表现出快速反复的决策风格。",
+  "version": 3,
+  "updatedAt": "2026-10-12T06:03:38+08:00"
+}
+RAW_JSON_END -->
